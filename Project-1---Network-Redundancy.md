@@ -20,3 +20,9 @@
 | web01 (LAN) | 10.0.5.100 |
 | xubuntu-wan | 10.0.17.45 |
 | xubuntu-lan | 10.0.5.6 |
+
+# Configuration Files
+
+[VYOS1](https://github.com/rdmullincyber/SEC-440-Tech-Journal/tree/master/Project%201%20Files/Vyos1)
+
+
