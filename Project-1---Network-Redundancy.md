@@ -21,8 +21,15 @@
 | xubuntu-wan | 10.0.17.45 |
 | xubuntu-lan | 10.0.5.6 |
 
-# Configuration Files
+# Configuration/ Configuration Files:
 
 [VYOS1](https://github.com/rdmullincyber/SEC-440-Tech-Journal/tree/master/Project%201%20Files/Vyos1)
+* Contains the config.boot file
 
+[VYOS2](https://github.com/rdmullincyber/SEC-440-Tech-Journal/tree/master/Project%201%20Files/Vyos2)
+* Contains the config.boot file
+
+[WEB01](https://github.com/rdmullincyber/SEC-440-Tech-Journal/tree/master/Project%201%20Files/Web01)
+* Changed Firewall rules to allow Port 80 and Port 22 traffic to go through
+* Changed various files for Google MFA to work, link above contains the SSHD and SSHD_Config files I adjusted to get MFA to work
 
