@@ -1,2 +1,2 @@
 # Project Reflections
-Here are where you can find my refleciton's sorted by specific projects
+Here are where you can find my reflections sorted by specific projects
