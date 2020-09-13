@@ -11,5 +11,12 @@
 
 | Name| IP |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Vyos1-eth0 (WAN) | 10.0.17.25 |
+| Vyos1-eth1 (LAN) | 10.0.5.2 |
+| Vyos2-eth0 (WAN) | 10.0.17.65 |
+| Vyos2-eth1 (LAN) | 10.0.5.3 |
+| VRRP (WAN) | 10.0.17.85 |
+| VRRP (LAN) | 10.0.5.1 |
+| web01 (LAN) | 10.0.5.100 |
+| xubuntu-wan | 10.0.17.45 |
+| xubuntu-lan | 10.0.5.6 |
