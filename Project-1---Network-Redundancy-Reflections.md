@@ -6,7 +6,7 @@
 
 As soon as we were able to, I hopped into View portal and immediately went to work. Funnily enough, before working on my own time I already had a small error getting into the super micro-ipmi GUI! The wrong password was assigned to me, but thankfully that got worked out very quickly and I was able to get right into working no problem. As with all of my Username/Passwords, I put them in a Document for easy tracking, I know this isn't the most secure, but I believe I am pretty safe currently here on my home network. Before working, I began to watch all of the videos provided in order to get a good sense of what I should be doing first in an unfamiliar setting.
 
-[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/tree/master/Sec480/ISOMOUNT.PNG]]
+[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/ISOMOUNT.PNG]]
 
 ## Week 2
 
