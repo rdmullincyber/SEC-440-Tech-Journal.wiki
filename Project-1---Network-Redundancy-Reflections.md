@@ -6,7 +6,25 @@
 
 As soon as we were able to, I hopped into View portal and immediately went to work. Funnily enough, before working on my own time I already had a small error getting into the super micro-ipmi GUI! The wrong password was assigned to me, but thankfully that got worked out very quickly and I was able to get right into working no problem. As with all of my Username/Passwords, I put them in a Document for easy tracking, I know this isn't the most secure, but I believe I am pretty safe currently here on my home network. Before working, I began to watch all of the videos provided in order to get a good sense of what I should be doing first in an unfamiliar setting.
 
+Alright, now to mount the VMWare iso, we need to go to virtual media, and then click CD-ROM image, here is where we need to put the share host: foster-synology.cyber.local. The Path to image, which should be easily accessible through the file explorer, the most important thing here though is to add .iso to the end of it! Then you put in the User/Pass for the file share, being 480guest and the password provided to us. You should be able to mount and then you are good to go. I suffered some difficulties here for some unknown reasons though. If I were to guess anything, maybe I did not type .iso correctly? That or the password. Whatever it was, I got it to work after minimal troubleshooting.
+
 [[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/ISOMOUNT.PNG]]
+
+After that, I went into the HTML5 interface for remote control, rebooted my system and got into the boot menu by pressing F11 on the virtual keyboard, chose the VMware iso and then sat through the loading times to get to the ESXI Installation. I forgot to take pictures during this set up due to me being preoccupied with other work at the moment, so you will see my configurations for this at the end of the process.
+
+At the ESXI installation, I followed the onscreen instructions given to me and then choose the smallest SSD to install ESXI on. Both SSD's were about the same size, so I ended up just choosing the second one provided to us. I also assigned my password to the Root user account! This password will also be used to sign on the web browser of VMWare ESXI.
+
+[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Super15.PNG]]
+
+[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Super15confiig.PNG]]
+
+
+Once Installation has finished, I assigned my new IP 192.168.3.40, assigned super15 to be the hostname and then applied the changes. Once done I was able to type in https://super15.cyber.local to access the VMWare ESXI web browser page.
+
+Finally I made a new storage system to use called datastore2-super15 in order to store all of my VM’s on, and renamed the first storage system to datastore1-super15 which is where the OS is held.
+
+[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/datastore.PNG]]
+
 
 ## Week 2
 
