@@ -15,7 +15,9 @@ while for the backup:
 After, commiting and saving, everything was perfectly in order! I can now start the new OPT stuff by adding the OPT network card to both of my VYOS boxes. Firstly, we need to go and add another network interface, nothing hard at this point, 10.0.6.2 for VYOS1 and 10.0.6.3 for VYOS2. After that, I made the VRRP between them, once again making VYOS2 the master for this VRRP, it should look something like this:
 
 **set high-availability vrrp group Foo vrid 12**
+
 **set high-availability vrrp group Foo interface eth2**
+
 **set high-availability vrrp group Foo virtual-address 10.0.6.1/24**
 
 Once that is done, I know I am going to need to adjust my NAT rules on both of the boxes, this is a simple fix however, I just need to change the translation address for NAT Destination rule 10 to be the IP for the HA's VRRP, which I already know will be 10.0.6.10. Once that is changed, DNS will need to be adjusted, another easy fix as all I need to do there is add a new listening address, being 10.0.6.2, and a new allow from, being the entire OPT network, 10.0.6.0/24. I believe at this point I am done configuring the VYOS boxes.
@@ -25,6 +27,7 @@ I need to set up Web02 now, however, the configuration is largely the same as We
 Now it is time for the HA servers, I have not used regular Ubuntu in quite some time. So besides setting up the network cards, it took me a while to remember that Ubuntu checks for an IP at boot, which was something I thought I needed to fix. I spent about 2o minutes trying to look into it, without realizing that it will just continue on after about 2 minutes of not being able to find an IP. Once that was done, I needed to look up how to use netplan once more to set up IP address information. Once found, I nano'd into the .yaml folder needed, until realizing I didn't sudo which required me to redo all the configuration once more. Once that was done, I tested my configuration by doing an apt-get update to see if I can connect to the internet, which I could! Knowing I am in the clear, I installed haproxy, by first doing:
 
 **sudo add-apt-repository ppa:vbernat/haproxy-1.8**
+
 **sudo apt-get install haproxy**
 
 Once installation was finished, all I needed to do was nano into the .cfg file for HA proxy and set up two sets of lines at the bottom of the page, one to define the listener, and a second one to set up the backend, or the servers that they will go between to make sure both are up. For the frontend I set up my bind to be *:80 at the time, with the mode being http and telling it to default to my web server backend, while for the backend its self, I also told it to use http, to roundrobin between the two and pointed to both of my web servers. With that I enable and started haproxy on HA1.
