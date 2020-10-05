@@ -1,9 +1,9 @@
 # Project 3 - Application and Database Redundancy
-# Below is a general topology of what the project would look like:
+## Below is a general topology of what the project would look like:
 
 [[https://github.com/rdmullincyber/SEC-440-Tech-Journal/blob/master/Project%203/Project%203.png]]
 
-# Below is a link to my Project 3 Demos, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube. There are two this week because I forgot to show off Heartbeat working!:
+## Below is a link to my Project 3 Demos, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube. There are two this week because I forgot to show off Heartbeat working!:
 
 [![](http://img.youtube.com/vi/Mg6r7-kYhAc/0.jpg)](http://www.youtube.com/watch?v=Mg6r7-kYhAc "")
 
