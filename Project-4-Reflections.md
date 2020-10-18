@@ -1,8 +1,8 @@
-### Federated Identity Project
+# Federated Identity Project
 
-##10/15/20
+## 10/15/20
 
-#Accessing AWS Instance
+### Accessing AWS Instance
 
 Starting off this project, I navigated over to my AWS Management Console. I have never used AWS before but I have seen how incredibly helpful it can be, so I am glad to be learning it for the first time. A video tutorial was provided to us to show us how to get a EC2 AWS instance up and running, which I followed very closely.
 
@@ -18,7 +18,7 @@ I however encountered an issue here, it would not let me run this due to it havi
 
 With that taken care of, I was able to fully get into my AWS instance. I am going to be using Wordpress as my application so lets get started with that.
 
-#LAMP Stack
+### LAMP Stack
 
 Time to do one of my favorite things! Setting up the LAMP stack! I just got done with this previously in my previous LAB but I will just go over some of the basic tasks I needed to do for old time sake.
 
@@ -114,7 +114,7 @@ sudo apache2ctl configtest
 
 Everything came back alright, and with that I reset Apache once again. I navigated to my apache page and I was able to get my certificate to show and browse using HTTPS! Now for wordpress.
 
-# Installing wordpress
+### Installing wordpress
 
 Our first task is making the databases, as I do not like wordpress, I went with very simple configurations to make this as easy as possible for me. I opened up mysql and created the wordpress database by running this command:
 
@@ -159,7 +159,7 @@ define('FS_METHOD', 'direct');
 
 With that done, I reset apache one last time and navigated to my website where I saw the wordpress installation waiting for me! I set up wordpress, made post and then proceeded to look up how to get single sign on to work.
 
-#Discord OAuth
+### Discord OAuth
 
 First things first, under the dashboard I need to go to the plugins tab and then click on add new plugins. Once inside, I need to search for the OAuth client, it should be the one that also mentions single sign on. Once downloaded, I now have a miniOrange tab on my dashboard.I clicked on and it then searched for Discord. Upon doing so, I am bourhg to a configuration page where it asks for various parameters such as Client ID and Client Secret.
 
