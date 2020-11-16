@@ -1,6 +1,6 @@
-# Project 4 - Federated Identity
+# Project 10 - LDAP Security 
 
-# Below is a link to my Project 4 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
+Below is a link to my Project 4 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
 
 [![](http://img.youtube.com/vi/dtOS1Z0Vdfg/0.jpg)](http://www.youtube.com/watch?v=dtOS1Z0Vdfg "")
 
