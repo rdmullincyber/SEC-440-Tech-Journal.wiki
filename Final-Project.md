@@ -5,7 +5,24 @@ For my final project, I decided that I wanted to take a look around the usage of
 
 As mentioned earlier, honeypots are made to attract attackers, so they will often contain weak passwords or have vulnerable ports that can be found via port scan. We need to try to attract as many people as possible to complete the role of a honeypot, and that is gaining information on current malicious actors. That is all essentially a honeypot does, is you use it to gain information and try to implement security practices that prevent or stop the methods that these actors are using to try to get into the system. It is helping a security practitioner understand these attacks a lot more and possibly find new threats that they would not necessarily think of.
 
-For my project, I am going to be using a collection of Honeypots known as T-Pot. T-Pot is a debian based dockered collection of Honeypots, meaning that it can run multiple honeypot daemons on  the same network while only taking up a small amount of space in the environment. T-Pot is using honeypots such as cowrie, conpot, and glutton to be able to create a perfect trap environment for attackers to try to get into. T-Pot also contains various tools to help visualize the data such as creating an ELK stack to visualize all events captured by T-Pot, Cockpit so we can have a web ui for docker, and various web dashboards such as Kibana to help visualize the data your system is collecting.
+For my project, I am going to be using a collection of Honeypots known as T-Pot. T-Pot is a debian based dockered collection of Honeypots that is made by T-Mobile. What this means is that it can run multiple honeypot daemons on  the same network while only taking up a small amount of space in the environment. T-Pot is using honeypots such as cowrie, conpot, and glutton to be able to create a perfect trap environment for attackers to try to get into. T-Pot also contains various tools to help visualize the data such as creating an ELK stack to visualize all events captured by T-Pot, Cockpit so we can have a web ui for docker, and various web dashboards such as Kibana to help visualize the data your system is collecting.
+## Honeypot Overview:
+
+```TXT
+ADBHoney: low interaction honeypot, designed to mainly catch malware being pushed
+ciscoasa: low interaction, able to detect a specific CVE (CVE-2018-01001)
+conpot: Collects intelligence about adversaries targeting ICS
+cowrie: Focuses on SSH/Telnet
+Dionaea: Focuses on a bunch of ports such as FTP,HTTP and SMB
+elasticpot: ELK honeypot
+heralding: Collects credentials and can emulate multiple ports like postgres, imap, HTTP
+honeytrap: FTP focus
+mailoney: SMTP
+rdpy: RDP focus
+snare/Tanner: Web application style honeypot
+suricata: Open source network threat detection engine. Capable of IDS, IPS and NSM.
+```
+
 ## Diagram:
 
 [[https://github.com/rdmullincyber/SEC-440-Tech-Journal/blob/master/images/image2.png]]
